@@ -9,7 +9,7 @@ Most recent update: adding a [3color signal-light](https://github.com/Geraffel-V
 * Powersocket; Kaltergäte-Einbaubuchse
 * PSU 230v -> 12V; 2,1A (MeanWell RS-25-12)
 * voltage regulator; 12V -> 5V
-* Raspberrry
+* Raspberrry Pi 3B
 * B33rn4ryCounterPCB
   * RTC
   * FET (L2203N / L3705N) + resistor 1k and 100k + control-LED (330R)
