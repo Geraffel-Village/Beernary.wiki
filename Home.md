@@ -18,7 +18,7 @@ Most recent update: adding a [3color signal-light](https://github.com/Geraffel-V
   * BC548C
 * 2 x DIN socket 5-pin
 * 2 diodes (for freerun of valve); 1N1005
-* LCD-Module; 3 x 21; HD44780
+* LCD-Module; 4 x 20; HD44780
   * Poti for contrast adjustment
 * 4 Port USB-Hub (internal)
 * Arduino Metro Mini
